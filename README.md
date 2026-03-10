@@ -1,7 +1,7 @@
 # -
 指定したシートの名簿リストを合算し、名簿ごとのファイルのフルパスの取得、フルパスから指定されるファイルの指定セルから数字を確認し、対応する日付を出力するコード
-Sub CollectFrom3Sheets()
 
+Sub CollectFrom3Sheets()
     ' --- 設定項目（GitHub公開用にマスク済み） ---
     ' 実際の環境（サーバーパスやユーザー名）に合わせて書き換えてください
     Const SERVER_PATH As String = "\\YOUR_SERVER_NAME\Public\"
